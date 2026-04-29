@@ -60,4 +60,4 @@ python manage.py runserver
 
 ## 📌 Author
 
-Your Name
+Revanth Nag Manepalli
