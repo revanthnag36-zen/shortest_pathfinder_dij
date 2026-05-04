@@ -1,4 +1,4 @@
-# 🇮🇳 Shortest Path Finder (India Map)
+Shortest Path Finder (India Map)
 
 This is a Django-based web application that finds the shortest path between two cities in India using Dijkstra’s Algorithm.
 It also shows the path on an interactive map using Leaflet.js.
@@ -20,13 +20,6 @@ It also shows the path on an interactive map using Leaflet.js.
 * Frontend: HTML, CSS, JavaScript
 * Map: Leaflet.js
 * Algorithm: Dijkstra
-
----
-
-## 📸 Demo
-
-(Add screenshots here)
-
 ---
 
 ## ⚙️ Installation
